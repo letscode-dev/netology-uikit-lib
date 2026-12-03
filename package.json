@@ -1,7 +1,7 @@
 {
   "name": "net-ui-5",
   "private": false,
-  "version": "0.1.0",
+  "version": "0.1.2",
   "type": "module",
   "scripts": {
     "build": "vite build && tsc -p tsconfig.build.json",

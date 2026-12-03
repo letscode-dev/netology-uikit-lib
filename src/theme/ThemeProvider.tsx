@@ -1,6 +1,7 @@
 import { createContext, useContext, useState } from "react";
 import { MantineProvider } from "@mantine/core";
 
+import "@mantine/core/styles.css";
 import "./tokens.css";
 
 interface IProps {
